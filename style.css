@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h1{
+    width: 100%;
+    background-color: gainsboro;
+    margin-bottom: 120px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 70px;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+input{
+    padding: 10px;
+    width: 250px;
+    font-size: 16px;
+}
+
+button{
+    padding: 10px 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
